@@ -3,3 +3,9 @@
 
 # Sau khi có conflict thì check lại PR của mình và fix conflict
 ![image](https://user-images.githubusercontent.com/68210899/87408343-86efb980-c5ed-11ea-8136-237a6b6588ff.png)
+
+# Sau khi có check comment của bạn partner thì thay đổi theo comment và lại push lên PR và resolved comment, yêu cầu bạn partner kiểm tra lại.
+![image](https://user-images.githubusercontent.com/68210899/87408753-24e38400-c5ee-11ea-9b17-e8d63d8e05f4.png)
+
+# Nếu được bạn partner approved rồi thì merge PR vào master
+![image](https://user-images.githubusercontent.com/68210899/87408954-73911e00-c5ee-11ea-8a05-e2585374fff9.png)
