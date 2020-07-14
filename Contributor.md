@@ -9,3 +9,5 @@
 
 # Nếu được bạn partner approved rồi thì merge PR vào master
 ![image](https://user-images.githubusercontent.com/68210899/87408954-73911e00-c5ee-11ea-8a05-e2585374fff9.png)
+
+![image](https://user-images.githubusercontent.com/68210899/87409362-0631bd00-c5ef-11ea-9fd3-d2c7ddb14a82.png)
